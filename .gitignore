@@ -1,0 +1,25 @@
+# Build artifacts
+.pio/
+build/
+.pio/build/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives
+*.7z
+*.zip
+*.rar
+
+# Claude Code
+.claude/
+
+# PlatformIO
+.pio/libdeps/
